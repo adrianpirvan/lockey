@@ -113,7 +113,7 @@ export default function FAQPage() {
           Frequently Asked Questions
         </h1>
         <p className="text-gray-400 text-lg max-w-lg mx-auto">
-          Everything you need to know about using Lockey luggage storage.
+          Everything you need to know about using Lokey luggage storage.
         </p>
       </div>
 

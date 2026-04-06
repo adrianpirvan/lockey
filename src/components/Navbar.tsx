@@ -27,7 +27,7 @@ export default function Navbar() {
               <span className="text-white font-bold text-sm">L</span>
             </div>
             <span className="text-white font-bold text-xl tracking-tight">
-              Lock<span className="text-orange-500">ey</span>
+              Lo<span className="text-orange-500">key</span>
             </span>
           </Link>
 

@@ -1,7 +1,7 @@
 {
   "name": "lockey",
   "version": "1.0.0",
-  "description": "Lockey - Tourist Luggage Locker Service",
+  "description": "Lokey - Tourist Luggage Locker Service",
   "private": true,
   "scripts": {
     "dev": "next dev",

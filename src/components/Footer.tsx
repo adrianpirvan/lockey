@@ -12,7 +12,7 @@ export default function Footer() {
                 <span className="text-white font-bold text-sm">L</span>
               </div>
               <span className="text-white font-bold text-xl">
-                Lock<span className="text-orange-500">ey</span>
+                Lo<span className="text-orange-500">key</span>
               </span>
             </Link>
             <p className="text-gray-400 text-sm leading-relaxed">
@@ -61,14 +61,14 @@ export default function Footer() {
             <ul className="space-y-2 text-sm text-gray-400">
               <li>📍 Your City</li>
               <li>📞 +00 000 000 000</li>
-              <li>✉️ hello@lockey.com</li>
+              <li>✉️ hello@lokey.com</li>
             </ul>
           </div>
         </div>
 
         <div className="mt-8 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-gray-500 text-xs">
-            © {new Date().getFullYear()} Lockey. All rights reserved.
+            © {new Date().getFullYear()} Lokey. All rights reserved.
           </p>
           <div className="flex items-center gap-4 text-xs text-gray-500">
             <Link href="#" className="hover:text-orange-400 transition-colors">Privacy Policy</Link>

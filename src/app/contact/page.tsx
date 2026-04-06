@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Get in touch with the Lockey team.",
+  description: "Get in touch with the Lokey team.",
 };
 
 const contactInfo = [
@@ -19,7 +19,7 @@ const contactInfo = [
   {
     icon: "✉️",
     label: "Email",
-    value: "hello@lockey.com",
+    value: "hello@lokey.com",
   },
   {
     icon: "⏰",

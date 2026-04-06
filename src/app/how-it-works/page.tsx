@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "How It Works",
-  description: "Learn how to store your luggage with Lockey in 4 easy steps.",
+  description: "Learn how to store your luggage with Lokey in 4 easy steps.",
 };
 
 const steps = [
@@ -60,7 +60,7 @@ export default function HowItWorksPage() {
           How It Works
         </h1>
         <p className="text-gray-400 text-lg max-w-xl mx-auto">
-          Storing your luggage with Lockey is quick, easy, and secure. Follow these 4 simple steps.
+          Storing your luggage with Lokey is quick, easy, and secure. Follow these 4 simple steps.
         </p>
       </div>
 

@@ -11,8 +11,8 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: "Lockey – Luggage Storage for Travellers",
-    template: "%s | Lockey",
+    default: "Lokey – Luggage Storage for Travellers",
+    template: "%s | Lokey",
   },
   description:
     "Secure, affordable luggage storage lockers for tourists. Drop your bags and explore the city hands-free.",

@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Locations",
-  description: "Find Lockey luggage storage locations near you.",
+  description: "Find Lokey luggage storage locations near you.",
 };
 
 const locations = [
@@ -120,7 +120,7 @@ export default function LocationsPage() {
         <div className="text-3xl mb-3">🏗️</div>
         <h2 className="text-white font-bold text-xl mb-2">More Locations Coming Soon</h2>
         <p className="text-gray-400 text-sm max-w-sm mx-auto">
-          We're expanding! Sign up to be notified when a new Lockey location opens near you.
+          We're expanding! Sign up to be notified when a new Lokey location opens near you.
         </p>
         <Link
           href="/contact"
